@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مَدار | Madar - بوابة السياحة الفلكية</title>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS Style -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <a href="#">مَـدار <span>| Madar</span></a>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#destinations">الوجهات</a></li>
+                    <li><a href="#booking">حجز رحلة</a></li>
+                    <li><a href="#about">عن المنصة</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>استكشف أسرار الكون مع <span>مَدار</span></h1>
+                    <p>رحلتك القادمة ليست على الأرض. انضم إلينا في تجربة فريدة للسياحة الفلكية واستكشاف الكواكب البعيدة بلمسة من الخيال والواقع الافتراضي.</p>
+                    <div class="hero-btns">
+                        <a href="#booking" class="btn btn-primary">احجز رحلتك الآن</a>
+                        <a href="#destinations" class="btn btn-secondary">استكشف الوجهات</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Slider Section -->
+    <section id="destinations" class="destinations">
+            <div class="container">
+                <h2 class="section-title">وجهاتنا الفريدة</h2>
+                <div class="slider-container">
+                    <div class="slider" id="slider">
+                        <div class="slide active">
+                            <div class="slide-image" style="background-image: url('images/mars.jpg');"></div>
+                            <div class="slide-content">
+                                <h3>كوكب المريخ</h3>
+                                <p>استكشف الكوكب الأحمر، وادي مارينر، وجبل أوليمبوس الشاهق في رحلة لا تُنسى.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image" style="background-image: url('images/moon.jpg');"></div>
+                            <div class="slide-content">
+                                <h3>القمر</h3>
+                                <p>عش تجربة انعدام الجاذبية في "بحر الهدوء" وشاهد الأرض من منظور لم تعهده من قبل.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image" style="background-image: url('imges/jupiter .jpg');"></div>
+                            <div class="slide-content">
+                                <h3>حلقات زحل</h3>
+                                <p>رحلة خيالية عبر حلقات الجليد والغبار المحيطة بجوهرة النظام الشمسي.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="prev" id="prevBtn"><i class="fas fa-chevron-right"></i></button>
+                    <button class="next" id="nextBtn"><i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form Section -->
+        <section id="booking" class="booking">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-info">
+                        <h2 class="section-title">ابدأ مغامرتك الكونية</h2>
+                        <p>املأ البيانات التالية وسيتواصل معك فريق الرحلات الفضائية لدينا لتأكيد تفاصيل رحلتك الافتراضية أو الواقعية.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> تدريب مكثف على رواد الفضاء</li>
+                            <li><i class="fas fa-check-circle"></i> تأمين شامل للرحلة</li>
+                            <li><i class="fas fa-check-circle"></i> تجربة واقع افتراضي 8K</li>
+                        </ul>
+                    </div>
+                    <div class="booking-form-container">
+                        <form id="bookingForm" novalidate>
+                            <div class="form-group">
+                                <label for="fullName">الاسم الكامل</label>
+                                <input type="text" id="fullName" placeholder="أدخل اسمك الثلاثي" required>
+                                <span class="error-msg" id="nameError">يرجى إدخال الاسم بشكل صحيح</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" placeholder="example@space.com" required>
+                                <span class="error-msg" id="emailError">يرجى إدخال بريد إلكتروني صالح</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="travelDate">تاريخ الرحلة المفضل</label>
+                                <input type="date" id="travelDate" required>
+                                <span class="error-msg" id="dateError">يرجى اختيار تاريخ مستقبلي</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="destination">الوجهة</label>
+                                <select id="destination" required>
+                                    <option value="">اختر وجهتك...</option>
+                                    <option value="mars">المريخ</option>
+                                    <option value="moon">القمر</option>
+                                    <option value="saturn">زحل</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-submit">تأكيد الحجز</button>
+                        </form>
+                        <div id="successMessage" class="success-message">
+                            <i class="fas fa-rocket"></i>
+                            <p>تم استلام طلبك بنجاح! استعد للانطلاق.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>مَـدار</h3>
+                    <p>منصتك الأولى للسياحة الفلكية واستكشاف الكون.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#destinations">الوجهات</a></li>
+                        <li><a href="#booking">الحجز</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>تابعنا في الفضاء</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2026 مَدار | Madar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="js/main.js"></script>
+</body>
+</html>

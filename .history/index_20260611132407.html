@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مَدار | منصة تفاعلية للسياحة الفلكية ورحلات الفضاء الافتراضية">
+    <title>مَدار | Madar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>مَدار <span>Madar</span></h1>
+            </div>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#destinations">الوجهات</a></li>
+                    <li><a href="#booking">احجز رحلتك</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>استكشف أبعاداً جديدة للكون</h2>
+                <p>انطلق في رحلات فضاء افتراضية وسياحة فلكية لا تُنسى مع مَدار.</p>
+                <a href="#destinations" class="btn">ابدأ الرحلة</a>
+            </div>
+        </section>
+
+        <!-- Destinations Section (Slider/Carousel) -->
+        <section id="destinations" class="destinations">
+            <div class="container">
+                <h2>استكشف الوجهات</h2>
+                <div class="slider-container">
+                    <button class="slider-btn next-btn" id="nextBtn">&#10095;</button>
+                    <div class="slider" id="slider">
+                        <!-- Cards -->
+                        <div class="slide active">
+                            <div class="card">
+                                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=600&auto=format&fit=crop');"></div>
+                                <div class="card-info">
+                                    <h3>كوكب المريخ</h3>
+                                    <p>اكتشف الكوكب الأحمر وتضاريسه المذهلة.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="card">
+                                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1614315584055-6b45d070b43e?q=80&w=600&auto=format&fit=crop');"></div>
+                                <div class="card-info">
+                                    <h3>حلقات زحل</h3>
+                                    <p>تمتع برؤية أقرب لحلقات زحل الجليدية الساحرة.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="card">
+                                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1543722530-d2c3201371e7?q=80&w=600&auto=format&fit=crop');"></div>
+                                <div class="card-info">
+                                    <h3>القمر</h3>
+                                    <p>رحلة كلاسيكية إلى الجار الأقرب للأرض.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" id="prevBtn">&#10094;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form Section -->
+        <section id="booking" class="booking">
+            <div class="container">
+                <h2>احجز رحلتك</h2>
+                <form id="bookingForm" class="booking-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">تاريخ الرحلة</label>
+                        <input type="date" id="date" name="date" required>
+                        <small class="error-msg"></small>
+                    </div>
+                    <button type="submit" class="btn">إرسال الطلب</button>
+                    <div id="form-success" class="success-msg hidden">تم استلام طلبك بنجاح! سنقوم بالتواصل معك قريباً.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 مَدار | Madar. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
